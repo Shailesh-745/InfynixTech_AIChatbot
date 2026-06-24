@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "category": "Artificial Intelligence",
+    "question": "What is Artificial Intelligence (AI)?",
+    "answer": "Artificial Intelligence (AI) is a branch of computer science focused on building smart systems capable of performing tasks that typically require human intelligence, such as visual perception, speech recognition, decision-making, and translation.",
+    "keywords": ["artificial intelligence", "what is ai", "define ai", "artificial", "intelligence", "ai definition"]
+  },
+  {
+    "id": 2,
+    "category": "Machine Learning",
+    "question": "What is Machine Learning (ML)?",
+    "answer": "Machine Learning (ML) is a subset of AI that enables computer systems to learn from data and improve their performance on a specific task over time without being explicitly programmed, using statistical models and algorithms.",
+    "keywords": ["machine learning", "what is ml", "define ml", "machine", "learning", "ml definition"]
+  },
+  {
+    "id": 3,
+    "category": "Deep Learning",
+    "question": "What is Deep Learning?",
+    "answer": "Deep Learning is a specialized subfield of Machine Learning inspired by the structure and function of the human brain's neural networks. It uses multi-layered artificial neural networks (deep neural networks) to learn patterns from complex, unstructured data.",
+    "keywords": ["deep learning", "neural networks", "deep neural network", "define deep learning", "deep"]
+  },
+  {
+    "id": 4,
+    "category": "Natural Language Processing",
+    "question": "What is Natural Language Processing (NLP)?",
+    "answer": "Natural Language Processing (NLP) is a field of AI that enables computers to understand, interpret, and generate human languages. It combines computational linguistics with machine learning to process text and speech.",
+    "keywords": ["natural language processing", "nlp", "what is nlp", "define nlp", "linguistics", "language processing"]
+  },
+  {
+    "id": 5,
+    "category": "Chatbots",
+    "question": "How does a chatbot work?",
+    "answer": "Chatbots process user input through an NLP engine to identify the user's intent and extract key entities, then route this structured information to a response generator (which can be rule-based, retrieval-based, or generative) to return an appropriate answer.",
+    "keywords": ["how chatbot works", "chatbot architecture", "how chatbots work", "bot mechanism", "flow"]
+  },
+  {
+    "id": 6,
+    "category": "Machine Learning",
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "answer": "Supervised learning uses labeled training data (inputs paired with correct outputs) to teach models to classify data or predict outcomes. Unsupervised learning analyzes unlabeled data to discover hidden patterns, groupings, or clusters without human intervention.",
+    "keywords": ["supervised", "unsupervised", "difference supervised unsupervised", "labeled data", "clustering"]
+  },
+  {
+    "id": 7,
+    "category": "Artificial Intelligence",
+    "question": "What are Large Language Models (LLMs)?",
+    "answer": "Large Language Models (LLMs) are advanced deep learning models trained on massive text datasets (often containing billions of parameters) capable of understanding, summarizing, generating, and translating human-like text. Examples include GPT-4, Gemini, and Llama.",
+    "keywords": ["llm", "large language models", "gpt", "gemini", "llama", "generative ai"]
+  },
+  {
+    "id": 8,
+    "category": "Artificial Intelligence",
+    "question": "What is the Turing Test?",
+    "answer": "Proposed by Alan Turing in 1950, the Turing Test evaluates a machine's ability to exhibit intelligent behavior indistinguishable from that of a human. A computer passes if a human evaluator cannot reliably tell the machine apart from a human during a text-only conversation.",
+    "keywords": ["turing test", "alan turing", "turing", "intelligence test", "pass turing test"]
+  },
+  {
+    "id": 9,
+    "category": "Machine Learning",
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning is an ML paradigm where an agent learns to make decisions by performing actions in an environment to maximize cumulative rewards, learning optimal behaviors through trial-and-error using feedback.",
+    "keywords": ["reinforcement learning", "reinforcement", "agent", "reward", "trial and error"]
+  },
+  {
+    "id": 10,
+    "category": "Machine Learning",
+    "question": "What is overfitting in Machine Learning?",
+    "answer": "Overfitting occurs when an ML model learns the details and noise in the training data to the extent that it performs exceptionally well on the training data but fails to generalize and perform accurately on new, unseen test data.",
+    "keywords": ["overfitting", "overfit", "generalization", "model error", "training error"]
+  },
+  {
+    "id": 11,
+    "category": "Machine Learning",
+    "question": "What is the difference between classification and regression?",
+    "answer": "In Machine Learning, classification predicts a discrete categorical class or label (e.g., deciding if an email is 'spam' or 'not spam'). Regression predicts a continuous, numerical value (e.g., predicting house prices, stock values, or temperature).",
+    "keywords": ["difference classification regression", "classification", "regression", "categorical vs continuous", "predict"]
+  },
+  {
+    "id": 12,
+    "category": "Natural Language Processing",
+    "question": "What is tokenization in NLP?",
+    "answer": "Tokenization is the process of breaking down a stream of text into smaller, individual units called tokens, such as words, subwords, or characters. These tokens serve as the basic building blocks for computational linguistic models.",
+    "keywords": ["tokenization", "tokenize", "tokens", "word parsing", "break down text"]
+  },
+  {
+    "id": 13,
+    "category": "Deep Learning",
+    "question": "What is an artificial neural network (ANN)?",
+    "answer": "An Artificial Neural Network (ANN) is a computational model inspired by the structure of biological brains. It consists of interconnected nodes (artificial neurons) organized in input, hidden, and output layers that transmit signals to process information.",
+    "keywords": ["neural network", "artificial neural network", "ann", "neurons", "layers", "input hidden output"]
+  },
+  {
+    "id": 14,
+    "category": "Chatbots",
+    "question": "What are chatbots' intents and entities?",
+    "answer": "An Intent represents the user's main goal or purpose behind a query (e.g., 'book a flight'). An Entity represents a specific piece of relevant information or parameter extracted from the query that provides context (e.g., 'New York' as a destination).",
+    "keywords": ["intents", "entities", "intent", "entity", "chatbot parameters", "extraction"]
+  },
+  {
+    "id": 15,
+    "category": "Machine Learning",
+    "question": "What is training data in AI?",
+    "answer": "Training data is the initial dataset used to train an AI or ML model. The model learns patterns, weights, and relationships from this data, which enables it to make accurate predictions or classifications on new, unseen data.",
+    "keywords": ["training data", "dataset", "test data", "learning dataset", "supervised training"]
+  }
+]
